@@ -1186,6 +1186,59 @@ button:disabled {
         cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* =========================
+   5分ゲーム ポータルリンク
+========================= */
+
+.portal-link-section {
+    margin-top: 28px;
+    padding-top: 24px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+    text-align: center;
+}
+
+.portal-link-section p {
+    margin: 0 0 12px;
+
+    color: #999999;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.portal-link {
+    display: inline-block;
+
+    padding: 12px 22px;
+
+    color: #ffffff;
+    background-color: #222222;
+
+    border: 1px solid #555555;
+    border-radius: 999px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.portal-link:hover {
+    color: #ffffff;
+    background-color: #c92a2a;
+    border-color: #c92a2a;
+
+    transform: translateY(-2px);
+}
+
 
 @keyframes combo-pop {
 
@@ -1263,6 +1316,24 @@ button:disabled {
     .combo-burst,
     .success-impact {
         animation: none;
+    }
+
+    .portal-link-section {
+        margin-top: 24px;
+        padding-top: 20px;
+    }
+
+    .portal-link-section p {
+        font-size: 12px;
+    }
+
+    .portal-link {
+        width: 100%;
+        max-width: 300px;
+
+        padding: 12px 16px;
+
+        font-size: 13px;
     }
 
 }
